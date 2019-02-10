@@ -1,3 +1,12 @@
+### Trabalho desenvolvivo por:
+
+**Arthur Ricardo Ribeiro Lopes . Matricula - 20170033039.**
+
+**Rhamon Espinola Pires. Matricula  - 2016081291 .**
+ 
+
+
+
 # **putPixel**
  
 Essa função tem o objetivo de desenhar um pixel na tela para isso ela manipula o ponteiro FBptr  que funciona como o ColorBuffer.Para essa manipulação deve ser passado um ponto (X,Y) e uma cor,para passar a cor foi criado uma struct chamada color que possui 4 valores (R de Red,G de Green,B de Blue  e A e alpha ou a transparência da cor):
