@@ -57,8 +57,26 @@ Essa função é simples ela recebe três pontos (x,y) e chama a função drawLi
 ![](https://lh3.googleusercontent.com/WjlOL3Nkfcn8X-a_5M1scZdfbtDJh0dcka4aSl5qmzPp7y1tGMvlEubl1kYrYcqcYFu0wCE1QwtyArVKxr2nXFlFm2JfjvBJjkiUZ2t7apWabnxrF58CELoHK6NO1yQCDIkapHGf)
 
 Um problema encontrado nessa função foi que quando ela chama a drawLine pode ser que o Xinicial seja maior que o Xfinal ou mesma coisa para o Y isso faria com que apareça apenas um ponto na tela.Para resolver esse problema dentro da função drawLine foi criado um condicional para esses casos que inverte o valor Inicial com o  final assim consertando esse problema.
-![]
 
-(https://lh3.googleusercontent.com/zSfNJ52Jlei1q_PupDLAs5vzAWKILG6oKNMG4si3IJHv6OKRO8nSgq_xVtC7xh22ta7dzSFkediv-1P9p6kXYmI9d7GxNsLDZm1v1uUSElLbSKhsxzvLr3L9lx7pavfTfqhxdE7T)
+![](https://lh3.googleusercontent.com/zSfNJ52Jlei1q_PupDLAs5vzAWKILG6oKNMG4si3IJHv6OKRO8nSgq_xVtC7xh22ta7dzSFkediv-1P9p6kXYmI9d7GxNsLDZm1v1uUSElLbSKhsxzvLr3L9lx7pavfTfqhxdE7T)
+
+Resultado do drawTriangle:
+
+![](https://lh6.googleusercontent.com/1lT8W6tIAiTPIwl-2MkOj9rs1zJ9JBDSeyAkwm4i0yAnyQrK9dcIx2c2CQzCPlllMdFM41W7k-mHhPaK27SMlUCO9eFPRAhqa3JnBtExlgk8YHju-kbJdjCGlC2g8G3Lma3b9v_9)
+
+# Interpolação de cor
+
+Para a interpolação de cor foi feito uma modificação na struct color, foi incluído um valor final para cada cor e também uma valor para a variação de cada cor:
+
+![](https://lh5.googleusercontent.com/WwiaXV4Di23brZV04U6cbpZOe7mWfoVITt0a08ThoQMHyQ1cE6Wc83Jfimrl5xQVg-3lDNAQzu_QOyvNPpuyT8x7VKCwH4E4bYoJiKA)
+
+Para calcular a variação foi criado uma função que recebe uma cor e o delta x e o delta y o cálculo consiste em subtrair a cor inicial da cor final e dividir o resultado pela maior variação(ou em X ou em Y) : 
+
+![](https://lh6.googleusercontent.com/yfAoH5eqzPm7gznFmYVUiTDASVxR0iNUfdFa6EpRwmxRTZRwZ4fLHvM5NbHy9h623_C-WF_NaSJY79rH8EW6ftwuyO8kpCZGC4Y0OTdvJUUjMdshrH_z_9P-_lrDpYhos7Fg0m1W)
+
+Depois da variação calculada agora depois de cada putPixel essa variação é incrementada na cor inicial até atingir a cor final no último pixel:
+
+![](https://lh6.googleusercontent.com/_jCIMbVfiUGZThlEg8FOdfemaQmkpNhIEjzwkASTgWbKtFRs4EnkB55-5FkfoWWZiFZQAm7B4L1aIWln3vcdz1aO9BM-Myj2_xnbg6cDEP9rsiLFcr41gRWeq4skLjFffAQ62Gpz)
+
 
 
