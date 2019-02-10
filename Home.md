@@ -78,5 +78,14 @@ Depois da variação calculada agora depois de cada putPixel essa variação é 
 
 ![](https://lh6.googleusercontent.com/_jCIMbVfiUGZThlEg8FOdfemaQmkpNhIEjzwkASTgWbKtFRs4EnkB55-5FkfoWWZiFZQAm7B4L1aIWln3vcdz1aO9BM-Myj2_xnbg6cDEP9rsiLFcr41gRWeq4skLjFffAQ62Gpz)
 
+Resultado da interpolação de cor do vermelho para o verde:
+
+![](https://lh6.googleusercontent.com/YQP5ibw6XjfVQM2sgGohMxasTjUSAmrsco_GiFX36PUw-a93vB0kt3ozGyCLwJWkXiyYNaD4gcQ8x16IZKeM2HY0ootRa7S7iPy9zJRsVWrjDB14uEocGCQYI-0rZHcv83U6QZTM)
+
+## Referências:
+* Notas de Aula do Prof. Christian.
+* [The Bresenham Line-Drawing Algorithm, por Colin Flanagan.](http://www.cs.helsinki.fi/group/goa/mallinnus/lines/bresenh.html)
+* [Bresenham’s line algorithm (Wikipedia).](https://en.wikipedia.org/wiki/Bresenham%27s_line_algorithm)
+
 
 
