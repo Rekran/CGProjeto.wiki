@@ -1,4 +1,4 @@
-### Trabalho desenvolvivo por:
+### Trabalho desenvolvido por:
 
 **Arthur Ricardo Ribeiro Lopes . Matricula - 20170033039.**
 
