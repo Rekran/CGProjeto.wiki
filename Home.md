@@ -49,7 +49,7 @@ Para o octante 2 o DeltaY é maior que o DeltaX, portanto, o pixel que sempre se
 
 Para o octante 7 é utilizado o algoritmo do octante 2 porém nesse octante iremos sempre decrementar o Y uma vez que a reta nesse octante cresce negativamente.
 
-![](https://lh3.googleusercontent.com/HDkD2TybGjmWV8-DAgeELuFdVuPw5PRfF4eQAcLIcKVMbTHjwfurYRdtcdPVlQ25QrGnPFqt6s0ke-BNigs4qlmeBV46yTqSatk2EP8)
+![](https://lh6.googleusercontent.com/f3ssQwBqHb3P2PasV5Be6osjPl4RJcFt7UN6s_NdMpLkEvkGNywCTar7yNbFng3zhe10zmJicpxJjjPB0Q8wSyOIGTkXMuRMuDBeqTY)
 
 Para o octante 8 é utilizado o algoritmo padrão como no octante 1 mas dessa vez iremos decrementar o X já que a reta nesse octante assim como no octante 7 cresce negativamente.
 
